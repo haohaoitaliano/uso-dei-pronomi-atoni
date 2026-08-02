@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f3eb" />
+    <meta name="description" content="直接宾语代词和间接宾语代词意大利语翻译练习" />
+    <title>意大利语宾语代词复习</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="回到练习开始">
+          <span class="brand-mark" aria-hidden="true">IT</span>
+          <span>意语练习室</span>
+        </a>
+        <button class="text-button" id="resetButton" type="button">重新开始</button>
+      </header>
+
+      <section class="intro" aria-labelledby="pageTitle">
+        <p class="eyebrow">PRONOMI ATONI · A2–B1</p>
+        <h1 id="pageTitle">直接宾语代词<br />和间接宾语代词复习</h1>
+        <p class="intro-copy">把中文翻译成完整的意大利语句子。先观察动词，再判断该用哪个代词。</p>
+        <div class="legend" aria-label="练习信息">
+          <span>30 道题</span><span>每组 5 题</span><span>自动保存</span>
+        </div>
+      </section>
+
+      <section class="practice" id="practiceSection" aria-labelledby="progressLabel">
+        <div class="progress-row">
+          <p id="progressLabel">第 1 组 / 共 6 组</p>
+          <p id="rangeLabel">第 1—5 题 / 共 30 题</p>
+        </div>
+        <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
+
+        <div class="group-heading">
+          <div>
+            <p class="question-kicker" id="questionKicker">请翻译成意大利语</p>
+            <h2 id="groupTitle">本组练习</h2>
+          </div>
+          <span class="group-badge" id="sectionLabel">翻译练习</span>
+        </div>
+
+        <div class="question-list" id="questionList"></div>
+
+        <div class="group-panel">
+          <p class="group-note" id="groupNote" role="status" aria-live="polite">请完成上面 5 题，再统一检查本组答案。</p>
+          <div class="answer-actions">
+            <button class="primary-button" id="checkGroupButton" type="button">检查本组答案</button>
+            <button class="secondary-button" id="revealGroupButton" type="button">查看本组答案</button>
+          </div>
+        </div>
+
+        <nav class="question-nav" aria-label="组别导航">
+          <button class="nav-button" id="prevGroupButton" type="button">← 上一组</button>
+          <div class="dot-nav" id="groupNav" aria-label="选择组别"></div>
+          <button class="nav-button next-group-button" id="nextGroupButton" type="button" disabled>下一组 →</button>
+        </nav>
+      </section>
+
+      <section class="results" id="resultsSection" hidden aria-labelledby="resultsTitle">
+        <p class="eyebrow">RISULTATO</p>
+        <h2 id="resultsTitle">练习完成</h2>
+        <p class="result-message" id="resultMessage"></p>
+
+        <div class="score-grid">
+          <div><strong id="correctCount">0</strong><span>正确题数</span></div>
+          <div><strong id="wrongCount">0</strong><span>错误题数</span></div>
+          <div class="score-main"><strong id="scoreValue">0</strong><span>总得分</span></div>
+        </div>
+
+        <div class="review-block">
+          <div class="review-heading">
+            <h3>错题总结</h3>
+            <span id="reviewCount"></span>
+          </div>
+          <div id="mistakeList"></div>
+        </div>
+
+        <div class="rules-block">
+          <div class="rules-heading">
+            <span class="rule-number">01</span>
+            <div><p>REGOLA</p><h3>直接宾语</h3></div>
+          </div>
+          <p>动词后面直接接人或事物，不需要介词 <i>a</i>。</p>
+          <ul class="example-list">
+            <li><span>amare qualcuno</span><code>La amo.</code></li>
+            <li><span>conoscere qualcuno</span><code>Li conosco.</code></li>
+            <li><span>aiutare qualcuno</span><code>Ti aiuto.</code></li>
+            <li><span>invitare qualcuno</span><code>La invito.</code></li>
+            <li><span>vedere qualcuno</span><code>Li vedo.</code></li>
+            <li><span>aspettare qualcuno</span><code>Li aspetto.</code></li>
+          </ul>
+
+          <div class="rules-heading rule-separator">
+            <span class="rule-number">02</span>
+            <div><p>REGOLA</p><h3>间接宾语</h3></div>
+          </div>
+          <p>动词后面通常是 <i>a qualcuno</i>。</p>
+          <ul class="example-list">
+            <li><span>telefonare a qualcuno</span><code>Le telefono.</code></li>
+            <li><span>scrivere a qualcuno</span><code>Gli scrivo.</code></li>
+            <li><span>parlare a qualcuno</span><code>Le parlo.</code></li>
+            <li><span>rispondere a qualcuno</span><code>Gli rispondo.</code></li>
+            <li><span>raccontare qualcosa a qualcuno</span><code>Mi racconta un segreto.</code></li>
+            <li><span>regalare qualcosa a qualcuno</span><code>Le regalo dei fiori.</code></li>
+          </ul>
+
+          <div class="rules-heading rule-separator">
+            <span class="rule-number">03</span>
+            <div><p>REGOLA</p><h3>命令式和代词</h3></div>
+          </div>
+          <p>肯定命令式中，非重读代词通常和动词连写。</p>
+          <ul class="example-list">
+            <li><span>telefona + le</span><code>Telefonale!</code></li>
+            <li><span>invita + li</span><code>Invitali!</code></li>
+            <li><span>di' + mi</span><code>Dimmi!</code></li>
+            <li><span>aiuta + ci</span><code>Aiutaci!</code></li>
+            <li><span>scrivi + gli</span><code>Scrivigli!</code></li>
+          </ul>
+        </div>
+
+        <button class="primary-button wide-button" id="returnButton" type="button">返回练习继续修改</button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
