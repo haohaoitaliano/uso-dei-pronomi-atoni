@@ -12,7 +12,7 @@ const QUESTIONS = [
   { zh: "我每天都给他发消息。", answers: ["Gli mando un messaggio ogni giorno.", "Gli invio un messaggio ogni giorno.", "Ogni giorno gli mando un messaggio.", "Ogni giorno gli invio un messaggio.", "Io gli mando un messaggio ogni giorno.", "Io gli invio un messaggio ogni giorno."] },
   { zh: "我昨天见到了她。", answers: ["L'ho vista ieri.", "Ieri l'ho vista.", "Io l'ho vista ieri."] },
   { zh: "我们经常帮助他们。", answers: ["Li aiutiamo spesso.", "Spesso li aiutiamo.", "Noi li aiutiamo spesso.", "Noi spesso li aiutiamo."] },
-  { zh: "她给我讲了一个秘密。", answers: ["Mi ha raccontato un segreto.", "Lei mi ha raccontato un segreto."] },
+  { zh: "她给我讲了一个秘密。", answers: ["Mi ha detto un segreto.", "Mi ha raccontato un segreto.", "Lei mi ha detto un segreto.", "Lei mi ha raccontato un segreto."] },
   { zh: "我不认识他。", answers: ["Non lo conosco.", "Io non lo conosco."] },
   { zh: "你可以给我打电话吗？", answers: ["Mi puoi telefonare?", "Puoi telefonarmi?", "Puoi chiamarmi?", "Mi puoi chiamare?", "Tu mi puoi telefonare?", "Tu puoi telefonarmi?", "Tu puoi chiamarmi?", "Tu mi puoi chiamare?"] },
   { zh: "老师问了我们一个问题。", answers: ["L'insegnante ci ha fatto una domanda.", "Il professore ci ha fatto una domanda.", "La professoressa ci ha fatto una domanda.", "Il docente ci ha fatto una domanda.", "La docente ci ha fatto una domanda."] },
